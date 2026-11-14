@@ -1,7 +1,3 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
- */
 package vista;
 
 import controlador.ControladorDocuFlow;
@@ -61,13 +57,11 @@ public class FrmPrincipal extends javax.swing.JFrame {
 
         controlador.actualizarEstadisticas();
 
-        // 1. Actualizar los 4 indicadores superiores
         lblTotalDocs1.setText(String.valueOf(controlador.obtenerTotalDocumentos()));
         lblTotalRevision.setText(String.valueOf(controlador.obtenerTotalPorEstado(Documento.ESTADO_EN_REVISION)));
         lblTotalAprobados.setText(String.valueOf(controlador.obtenerTotalPorEstado(Documento.ESTADO_APROBADO)));
         lblTotalRechazados.setText(String.valueOf(controlador.obtenerTotalPorEstado(Documento.ESTADO_RECHAZADO)));
 
-        // 2. Llenar la JTable recorriendo el Arreglo 1D de áreas y la Matriz 2D de conteo
         modeloTablaMatriz.setRowCount(0);
         GestorEstadisticasMatriz gestor = controlador.getGestorEstadisticas();
         String[] areas = gestor.getAreas();
@@ -84,7 +78,6 @@ public class FrmPrincipal extends javax.swing.JFrame {
             modeloTablaMatriz.addRow(fila);
         }
 
-        // 3. Mostrar el recorrido del Arreglo Unidimensional en la etiqueta inferior
         StringBuilder textoAreas = new StringBuilder("Áreas registradas (Arreglo 1D): ");
         for (int i = 0; i < areas.length; i++) {
             textoAreas.append(areas[i]);
@@ -358,19 +351,15 @@ public class FrmPrincipal extends javax.swing.JFrame {
     }//GEN-LAST:event_btnSalirActionPerformed
 
     private void lblTotalRevisionComponentAdded(java.awt.event.ContainerEvent evt) {//GEN-FIRST:event_lblTotalRevisionComponentAdded
-        // TODO add your handling code here:
     }//GEN-LAST:event_lblTotalRevisionComponentAdded
 
     private void lblTotalDocs1ComponentAdded(java.awt.event.ContainerEvent evt) {//GEN-FIRST:event_lblTotalDocs1ComponentAdded
-        // TODO add your handling code here:
     }//GEN-LAST:event_lblTotalDocs1ComponentAdded
 
     private void lblTotalAprobadosComponentAdded(java.awt.event.ContainerEvent evt) {//GEN-FIRST:event_lblTotalAprobadosComponentAdded
-        // TODO add your handling code here:
     }//GEN-LAST:event_lblTotalAprobadosComponentAdded
 
     private void lblTotalRechazadosComponentAdded(java.awt.event.ContainerEvent evt) {//GEN-FIRST:event_lblTotalRechazadosComponentAdded
-        // TODO add your handling code here:
     }//GEN-LAST:event_lblTotalRechazadosComponentAdded
 
     /**

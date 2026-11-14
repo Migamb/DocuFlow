@@ -1,7 +1,3 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
- */
 package vista;
 import controlador.ControladorDocuFlow;
 import estructuras.NodoDocumento;
@@ -383,7 +379,6 @@ public class FrmDocumentos extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void txtIdDocumentoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtIdDocumentoActionPerformed
-        // TODO add your handling code here:
     }//GEN-LAST:event_txtIdDocumentoActionPerformed
 
     private void btnRegistrarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnRegistrarActionPerformed
